@@ -26,8 +26,7 @@
     },
     "sporadic": {
       "targets": "gtceu:coal"
-    },
-    "y_radius": 6
+    }
   },
   "height_range": {
     "height": {

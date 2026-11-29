@@ -1,6 +1,7 @@
 package com.gregtechceu.gtceu.api.data.worldgen;
 
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.StringRepresentable;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.structure.templatesystem.AlwaysTrueTest;
@@ -24,7 +25,7 @@ public interface IWorldGenLayer extends StringRepresentable {
     @Deprecated(forRemoval = true)
     @ApiStatus.ScheduledForRemoval(inVersion = "9.0.0")
     @ApiStatus.OverrideOnly
-    default boolean isApplicableForLevel(ResourceKey<Level> level) {
+    default boolean isApplicableForLevel(ResourceLocation level) {
         return false;
     }
 
